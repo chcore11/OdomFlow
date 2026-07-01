@@ -1,0 +1,33 @@
+﻿# Build outputs
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+
+# STM32CubeIDE / Eclipse local files
+.metadata/
+.settings/
+*.launch
+RemoteSystemsTempFiles/
+
+# Archives / old backup
+*.rar
+*.zip
+*.7z
+
+# Old candidate code outside main project
+main.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local backups
+*.bak_*
